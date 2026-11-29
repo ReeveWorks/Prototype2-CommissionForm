@@ -20,6 +20,8 @@ function Form() {
         <br></br>
         {/* Temporary Form Title */}
 
+        <FormT />
+
       </div>
     </div>
   )

@@ -8,7 +8,7 @@ function FormT() {
 
   return (
     <div className='formT'>
-        
+        Hello World
     </div>
   )
 }
