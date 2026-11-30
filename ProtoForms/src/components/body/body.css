@@ -26,7 +26,6 @@
 
     align-items: center;
 }
-
 .theme--backdrop-01 {
     background-color: var(--color-bg-main);
     position: absolute;
@@ -36,4 +35,14 @@
     bottom: 0;
 
     opacity: 80%;
+}
+
+.clerk-img{
+    position: absolute;
+}
+
+.clerk-img img{
+    width: 1000px;
+    height: 100%;
+    object-fit: cover;
 }

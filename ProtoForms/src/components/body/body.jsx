@@ -5,7 +5,8 @@ import './body.css'
 import Home from '../../pages/home/home.jsx'
 import Form from '../../pages/form/form.jsx'
 
-//components
+//components    
+import clerkImage from '../../assets/clerk_temp.png'
 
 //functional component
 import { useState } from 'react'
@@ -17,6 +18,10 @@ function body() {
   return (
     <>
       <div className='body'>
+        <div className='clerk-img'>
+          <img src={clerkImage} alt='clerk' />
+        </div>
+        
         {/* <Home /> */}
         <Form />
       </div>
