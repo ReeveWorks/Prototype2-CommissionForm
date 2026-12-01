@@ -18,3 +18,11 @@
     align-items: center;
     text-align: center;
 }
+
+
+/* Media Queries */
+@media (max-width: 1000px) {
+  .form {
+    width: 100%;
+  }
+}

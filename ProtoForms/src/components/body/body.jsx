@@ -22,8 +22,8 @@ function body() {
           <img src={clerkImage} alt='clerk' />
         </div>
         
-        {/* <Home /> */}
-        <Form />
+        <Home />
+        {/* <Form /> */}
       </div>
     </>
   )
