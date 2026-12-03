@@ -23,7 +23,7 @@ function body() {
         </div>
         
         {/* <Home /> */}
-        <Form />
+        {/* <Form /> */}
       </div>
     </>
   )

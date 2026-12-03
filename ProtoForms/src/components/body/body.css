@@ -7,18 +7,21 @@
     /* background-size: 15cm 8.44cm; */
     background-size: 650px;
     background-repeat: repeat;
-    background-position: center; 
+    background-position: center;
 
     align-items: center;
     display: flex;
     flex-direction: column;
+
+    overflow: hidden;
+    position: relative;
 }
 
-.theme--body-01{
+.theme--body-01 {
     position: relative;
     width: 1000px;
     min-height: 100vh;
-    
+
     backdrop-filter: blur(0.85px);
 
     border-left: 2px solid var(--color-primary);
@@ -26,6 +29,7 @@
 
     align-items: center;
 }
+
 .theme--backdrop-01 {
     background-color: var(--color-bg-main);
     position: absolute;
@@ -37,13 +41,14 @@
     opacity: 80%;
 }
 
-.clerk-img{
+.clerk-img {
     position: fixed;
     top: 0;
+    right: 0;
 }
 
-.clerk-img img{
-    width: 1000px;
+.clerk-img img {
+    width: 500px;
     height: 100%;
     object-fit: cover;
 }
