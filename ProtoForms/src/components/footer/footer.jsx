@@ -32,7 +32,7 @@ function Footer() {
         {footerContent()}
       </div>
 
-      <div className={`footer footer--bottom ${isAtTop ? 'item-hide' : ''}`}>
+      <div className={`footer footer--bottom`}>
         {footerContent()}
       </div>
     </>

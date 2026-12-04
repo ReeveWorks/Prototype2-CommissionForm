@@ -9,20 +9,19 @@ import Form from '../../pages/form/form.jsx'
 import clerkImage from '../../assets/clerk_temp.png'
 
 //functional component
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 
 
 function body() {
-  const [count, setCount] = useState(0)
 
   return (
     <>
       <div className='body'>
-        <div className='clerk-img'>
+        <div className={`clerk-img`}>
           <img src={clerkImage} alt='clerk' />
         </div>
         
-        {/* <Home /> */}
+        <Home />
         {/* <Form /> */}
       </div>
     </>
