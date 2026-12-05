@@ -29,3 +29,9 @@
 .footer--bottom {
     position: static;
 }
+
+.footer--bottom2 {
+    transition-property: none;
+    transition-duration: none;
+    transition-timing-function: none;
+}

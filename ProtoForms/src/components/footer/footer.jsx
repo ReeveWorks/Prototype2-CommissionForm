@@ -6,10 +6,16 @@ import { useEffect, useState } from 'react'
 
 function Footer() {
   const [isAtTop, setIsAtTop] = useState(true)
+  // const [isAtBottom, setIsAtBottom] = useState(false)
 
   useEffect(() => {
     const handleScroll = () => {
       setIsAtTop(window.scrollY === 0)
+      // setIsAtBottom(
+      //   window.scrollY > 0 &&
+      //     window.innerHeight + window.scrollY >=
+      //       document.documentElement.scrollHeight - 1,
+      // )
     }
 
     handleScroll()
