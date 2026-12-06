@@ -30,9 +30,12 @@ function body() {
   return (
     <>
       <div className='body'>
-        <div className={`clerk-img`}>
-          <img src={clerkImage} style={{ transform: `translateY(${position}px)` }} alt='clerk' />
+        <div className={`clerk-img`} style={{ transform: `translateY(${position}px)` }}>
+          <img src={clerkImage} alt='clerk' />
         </div>
+        {/* <div className={`clerk-img`}>
+          <img src={clerkImage} alt='clerk' />
+        </div> */}
         
         <Home />
         {/* <Form /> */}

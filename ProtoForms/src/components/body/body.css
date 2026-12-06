@@ -45,6 +45,10 @@
     position: fixed;
     top: 0;
     right: 0;
+    
+    /* transition-property: transform;
+    transition-duration: 0.2s;
+    transition-timing-function: linear; */
 }
 
 .clerk-img img {
