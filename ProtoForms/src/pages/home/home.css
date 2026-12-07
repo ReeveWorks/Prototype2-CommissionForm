@@ -1,5 +1,6 @@
 .home {
   /* add styles for the main div for the home page */
+  transform: translateZ(0); 
 }
 
 .home--content {

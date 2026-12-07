@@ -13,29 +13,14 @@ import { useState, useEffect } from 'react'
 
 
 function body() {
-  const [position, setPosition] = useState(0);
-
-  useEffect(() => {
-    const handleScroll = () => {
-      setPosition(window.scrollY+position);
-    }
-
-    handleScroll()
-    window.addEventListener('scroll', handleScroll, { passive: true })
-
-    return () => window.removeEventListener('scroll', handleScroll)
-  }, [])
-
 
   return (
     <>
       <div className='body'>
-        <div className={`clerk-img`} style={{ transform: `translateY(${position}px)` }}>
+        <div className='body--backdrop'></div>
+        <div className={`clerk-img`}>
           <img src={clerkImage} alt='clerk' />
         </div>
-        {/* <div className={`clerk-img`}>
-          <img src={clerkImage} alt='clerk' />
-        </div> */}
         
         <Home />
         {/* <Form /> */}

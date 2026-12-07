@@ -2,19 +2,22 @@
     background-color: var(--color-backdrop-main);
     width: 100%;
     min-height: 100dvh;
+    
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+
+    position: fixed;
+}
+
+.body--backdrop {
+    position: absolute;
 
     background-image: var(--background-main);
     /* background-size: 15cm 8.44cm; */
     background-size: 650px;
     background-repeat: repeat;
     background-position: center;
-
-    align-items: center;
-    display: flex;
-    flex-direction: column;
-
-    overflow: hidden; 
-    transform: translateZ(0); 
 }
 
 .theme--body-01 {
@@ -45,10 +48,6 @@
     position: fixed;
     top: 0;
     right: 0;
-    
-    /* transition-property: transform;
-    transition-duration: 0.2s;
-    transition-timing-function: linear; */
 }
 
 .clerk-img img {
