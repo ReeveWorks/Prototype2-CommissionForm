@@ -17,21 +17,3 @@
     transition-duration: 0.25s;
     transition-timing-function: linear;
 }
-
-.footer--visible {
-    transform: translateY(0);
-}
-
-.footer--hidden {
-    transform: translateY(100%);
-}
-
-.footer--bottom {
-    position: static;
-}
-
-.footer--bottom2 {
-    transition-property: none;
-    transition-duration: none;
-    transition-timing-function: none;
-}

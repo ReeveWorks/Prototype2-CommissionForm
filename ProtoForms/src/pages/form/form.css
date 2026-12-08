@@ -1,5 +1,6 @@
 .form {
-  /* add styles for the main div for the home page */
+  transform: translateZ(0); 
+  margin-bottom: 35px;
 }
 
 .form--content {
