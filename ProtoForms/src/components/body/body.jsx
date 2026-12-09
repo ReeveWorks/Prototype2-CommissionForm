@@ -18,12 +18,13 @@ function body() {
     <>
       <div className='body'>
         <div className='body--backdrop'></div>
+        
         <div className={`clerk-img`}>
           <img src={clerkImage} alt='clerk' />
         </div>
         
-        <Home />
-        {/* <Form /> */}
+        {/* <Home /> */}
+        <Form />
       </div>
     </>
   )
