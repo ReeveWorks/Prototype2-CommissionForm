@@ -10,8 +10,8 @@ import FormT from '../../modals/template/list/form_temp'
 function Form() {
 
   return (
-    <div className='form theme--body-01'>
-      <div className='theme--backdrop-01'></div>
+    <div className='form'>
+      <div className='form--backdrop'></div>
       <div className='form--content'>
 
         {/* Temporary Form Title */}
