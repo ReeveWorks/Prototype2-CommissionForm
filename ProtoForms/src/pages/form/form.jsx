@@ -13,15 +13,7 @@ function Form() {
     <div className='form'>
       <div className='form--backdrop'></div>
       <div className='form--content'>
-
-        {/* Temporary Form Title */}
-        <h1>Sample Form</h1>
-        <br></br>
-        <br></br>
-        {/* Temporary Form Title */}
-
         <FormT />
-
       </div>
     </div>
   )
