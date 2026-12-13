@@ -24,7 +24,6 @@
     align-items: center;
     height: 200px;
 
-    background-image: var(--img-sample-01);
     background-position: center;
     background-size: cover;
 }

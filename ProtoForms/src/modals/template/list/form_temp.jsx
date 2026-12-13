@@ -8,14 +8,17 @@ function FormT() {
 
   return (
     <div className='formT'>
-        <div className='formT--banner' style={{ backgroundImage: "url('https://images.hdqwalls.com/wallpapers/anime-girl-headphones-looking-away-4k-ls.jpg')" }}>
-          <div className='formT--banner-content'>
-            Hello World
-          </div>
+      <div className='formT--banner' style={{ backgroundImage: "url('https://images.hdqwalls.com/wallpapers/anime-girl-headphones-looking-away-4k-ls.jpg')" }}>
+        <div className='formT--banner-content'>
+          Chibi Commission Form with a very long title that will overflow the container and be truncated with an ellipsis at the end.
         </div>
-        Hello World
+      </div>
+      <form className='formT--content'>
+        <label for="fname">How do you want to be addressed as?</label>
+        <input type="text" id="fname" name="fname"></input>
+      </form>
     </div>
   )
 }
 
-export default FormT
+      export default FormT
