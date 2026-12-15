@@ -22,7 +22,7 @@
     font-size: 1.5rem;
     font-weight: 300;
     line-height: 2rem;
-    
+
     display: flex;
     text-align: center;
     align-items: center;
@@ -37,15 +37,31 @@
     gap: 1rem;
 }
 
-.formT--content input{
+.formT--content input {
     padding: 0.5rem;
-    border: 1px solid var(--color-border);
     border-radius: 4px;
+    font-size: var(--text-base);
+    color: var(--color-accent);
+
+    border: 2px solid transparent;
+    outline: none;
 }
 
-.formT--content label{
+.formT--content label {
     padding: 0.5rem;
-    border: 1px solid var(--color-border);
-    border-radius: 4px;
+    font-size: var(--text-h3);
+    border: none;
     resize: none;
+}
+
+input:hover {
+    border: 2px solid var(--color-accent);
+}
+input:focus {
+    border: 2px solid var(--color-accent);
+    outline: none;
+}
+::placeholder {
+    color: var(--text-main);
+    opacity: 0.65;
 }

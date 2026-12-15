@@ -16,9 +16,9 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
-  
+
   color: var(--color-primary);
-  background-color: var(--color-bg-main); 
+  background-color: var(--color-bg-main);
   /* color-scheme: light dark;*/
 }
 
@@ -30,6 +30,27 @@ input {
   font-family: 'Brush Script MT', 'Lucida Handwriting', cursive;
   width: 100%;
   box-sizing: border-box;
+  padding: 0.5rem;
+  border-radius: 4px;
+  font-size: var(--text-base);
+  color: var(--color-accent);
+
+  border: 2px solid transparent;
+  outline: none;
+}
+
+input:hover {
+  border: 2px solid var(--color-accent);
+}
+
+input:focus {
+  border: 2px solid var(--color-accent);
+  outline: none;
+}
+
+::placeholder {
+  color: var(--text-main);
+  opacity: 0.65;
 }
 
 textarea {
@@ -46,6 +67,6 @@ input[type="number"]::-webkit-inner-spin-button {
   appearance: none;
 }
 
-.indexApp{
+.indexApp {
   background-color: var(--color-bg-main);
 }
