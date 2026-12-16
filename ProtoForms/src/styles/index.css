@@ -29,13 +29,14 @@
 input {
   font-family: 'Brush Script MT', 'Lucida Handwriting', cursive;
   width: 100%;
-  box-sizing: border-box;
   padding: 0.5rem;
   border-radius: 4px;
+  text-align: center;
   font-size: var(--text-base);
   color: var(--color-accent);
 
   border: 2px solid transparent;
+  box-sizing: border-box;
   outline: none;
 }
 

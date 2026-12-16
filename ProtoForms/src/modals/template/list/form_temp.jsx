@@ -16,6 +16,8 @@ function FormT() {
       <form className='formT--content'>
         <label for="fname">How do you want to be addressed as?</label>
         <input type="text" id="fname" name="fname"></input>
+        <label for="email">Please provide your email address:</label>
+        <input type="email" id="email" name="email"></input>
       </form>
     </div>
   )
