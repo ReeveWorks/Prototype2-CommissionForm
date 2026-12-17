@@ -35,7 +35,7 @@ html.night {
 }
 
 /* Global Styles */
-.txt-unselectable {
+.txt-unSel {
   -webkit-user-select: none;
   -moz-user-select: none;
   -ms-user-select: none;

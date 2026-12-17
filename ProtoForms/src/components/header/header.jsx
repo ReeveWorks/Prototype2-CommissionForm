@@ -32,7 +32,7 @@ function Header() {
 
       <div className='header--container-buttons-top'>
         <div id="btn-theme" className='header--div-icon'>
-          <img className='txt-unselectable' src={theme.icon} alt="Theme Icon" onClick={() => dispatch(toggleTheme())} />
+          <img className='txt-unSel' src={theme.icon} alt="Theme Icon" onClick={() => dispatch(toggleTheme())} />
         </div>
       </div>
     </div>
