@@ -39,6 +39,9 @@
 .formT--content label {
     padding: 0.5rem;
     font-size: var(--text-h3);
+
+    justify-content: center;
+    align-items: center;
     border: none;
     resize: none;
 }
@@ -48,4 +51,20 @@
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
+}
+
+.formT--radioDev input[type="radio"] {
+    display: none;
+}
+
+.formT--radioDev label {
+    background-color: var(--color-bg-main);
+    width: 100%;
+
+    cursor: pointer;
+}
+
+.formT--radioDev input[type="radio"]:checked + label {
+    color: white;
+    background-color: var(--color-accent);
 }

@@ -19,16 +19,14 @@ function FormT() {
         
         <br className='txt-unSel'></br>
         
-        <div className='formT--radioDev txt-unSel'>
-          <label for="dev">Are you a developer?</label>
-          <input type="radio" id="dev" name="dev" value="yes"></input>
-          <label for="notDev">Are you not a developer?</label>
-          <input type="radio" id="notDev" name="dev" value="no"></input>
+        <label for="email" className='txt-unSel'>How would you like to be contacted?</label>
+        <div className='formT--radioDev txt-unSel' name="radioDev">
+          <input type="radio" id="op1" name="radioDev"></input>
+          <label For="op1">Email</label>
+
+          <input type="radio" id="op2" name="radioDev"></input>
+          <label For="op2">Facebook</label>
         </div>
-
-        <br className='txt-unSel'></br>
-
-        <label for="email" className='txt-unSel'>Please provide your email address:</label>
         <input type="email" id="email" name="email"></input>
       </form>
     </div>
