@@ -20,12 +20,15 @@ function FormT() {
         <br className='txt-unSel'></br>
         
         <label for="email" className='txt-unSel'>How would you like to be contacted?</label>
-        <div className='formT--radioDev txt-unSel' name="radioDev">
+        <div className='formT--radioDiv txt-unSel' name="radioDev">
           <input type="radio" id="op1" name="radioDev"></input>
           <label For="op1">Email</label>
 
           <input type="radio" id="op2" name="radioDev"></input>
           <label For="op2">Facebook</label>
+
+          <input type="radio" id="op3" name="radioDev"></input>
+          <label For="op3">Discord</label>
         </div>
         <input type="email" id="email" name="email"></input>
       </form>

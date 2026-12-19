@@ -8,7 +8,7 @@ function Footer() {
 
   return (
     <div className={`footer`}>
-      ©2026 ProtoForm v0.2 | This is a prototype. All rights reserved.
+      ©2026 ProtoForm v0.3 | This is a prototype. All rights reserved.
     </div>
   )
 }

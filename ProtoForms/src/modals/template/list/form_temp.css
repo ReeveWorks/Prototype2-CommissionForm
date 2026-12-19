@@ -35,7 +35,6 @@
     display: flex;
     flex-direction: column;
 }
-
 .formT--content label {
     padding: 0.5rem;
     font-size: var(--text-h3);
@@ -46,25 +45,23 @@
     resize: none;
 }
 
-.formT--radioDev {
+/* Radio Buttons */
+.formT--radioDiv {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
 }
-
-.formT--radioDev input[type="radio"] {
+.formT--radioDiv input[type="radio"] {
     display: none;
 }
-
-.formT--radioDev label {
+.formT--radioDiv label {
     background-color: var(--color-bg-main);
-    width: 100%;
-
+    flex: 1;
     cursor: pointer;
 }
-
-.formT--radioDev input[type="radio"]:checked + label {
+.formT--radioDiv input[type="radio"]:checked + label {
+    flex: 2;
     color: white;
     background-color: var(--color-accent);
 }
