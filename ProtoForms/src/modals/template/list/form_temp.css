@@ -35,9 +35,18 @@
     display: flex;
     flex-direction: column;
 }
-.formT--content label {
+.formT--content-label {
     padding: 0.5rem;
     font-size: var(--text-h3);
+
+    justify-content: center;
+    align-items: center;
+    border: none;
+    resize: none;
+}.formT--content-note {
+    font-size: var(--text-small);
+    color: color-mix(in srgb, var(--color-primary) 65%, transparent);
+    padding-bottom: 0.5rem;
 
     justify-content: center;
     align-items: center;
