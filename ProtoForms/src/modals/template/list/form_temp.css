@@ -74,3 +74,14 @@
     color: white;
     background-color: var(--color-accent);
 }
+
+/* Dropdown */
+.formT--dropdown {
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 0.25rem;
+    border: 1px solid var(--color-border);
+    background-color: var(--color-bg-main);
+    color: var(--color-text);
+    font-size: var(--text-base);
+}

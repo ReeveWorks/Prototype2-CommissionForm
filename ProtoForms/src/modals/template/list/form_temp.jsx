@@ -39,8 +39,22 @@ function FormT() {
         <label for="noItems" className='txt-unSel formT--content-label'>How many Chibi icons you want?</label>
         <label for="noItems" className='txt-unSel formT--content-note'>Please select from 1 to 5</label>
         <input type="number" id="noItems" name="noItems" min="1" max="5"></input>
-        
+
         <br className='txt-unSel'></br>
+        <br className='txt-unSel'></br>
+        
+        <label for="noItems" className='txt-unSel formT--content-label'>Choose art style?</label>
+        <div className='formT--radioDiv txt-unSel' name="radioDev1">
+          <input type="radio" id="op01" name="radioDev1"></input>
+          <label For="op01" className='txt-unSel formT--content-label'>Email</label>
+
+          <input type="radio" id="op02" name="radioDev1"></input>
+          <label For="op02" className='txt-unSel formT--content-label'>Facebook</label>
+
+          <input type="radio" id="op03" name="radioDev1"></input>
+          <label For="op03" className='txt-unSel formT--content-label'>Discord</label>
+        </div>
+                
       </form>
     </div>
   )
