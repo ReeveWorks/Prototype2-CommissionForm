@@ -44,15 +44,7 @@ function FormT() {
         <br className='txt-unSel'></br>
         
         <label for="noItems" className='txt-unSel formT--content-label'>Choose art style?</label>
-        <div className='formT--radioDiv txt-unSel' name="radioDev1">
-          <input type="radio" id="op01" name="radioDev1"></input>
-          <label For="op01" className='txt-unSel formT--content-label'>Email</label>
-
-          <input type="radio" id="op02" name="radioDev1"></input>
-          <label For="op02" className='txt-unSel formT--content-label'>Facebook</label>
-
-          <input type="radio" id="op03" name="radioDev1"></input>
-          <label For="op03" className='txt-unSel formT--content-label'>Discord</label>
+        <div className='formT--dropdown txt-unSel' name="radioDev1">
         </div>
                 
       </form>
