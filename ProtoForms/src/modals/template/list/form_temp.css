@@ -78,10 +78,17 @@
 /* Dropdown */
 .formT--dropdown {
     width: 100%;
-    padding: 0.5rem;
-    border-radius: 0.25rem;
-    border: 1px solid var(--color-border);
     background-color: var(--color-bg-main);
-    color: var(--color-text);
-    font-size: var(--text-base);
+    flex-direction: column;
+}
+.formT--dropdown input[type="radio"] {
+    display: none;
+}
+.formT--dropdown label {
+    background-color: var(--color-bg-main);
+    cursor: pointer;
+}
+.formT--dropdown input[type="radio"]:checked + label {
+    color: white;
+    background-color: var(--color-accent);
 }
