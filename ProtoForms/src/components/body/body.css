@@ -22,12 +22,13 @@
 
 .clerk-img {
     position: fixed;
-    top: 0;
+    bottom: 0;
     right: 0;
+    margin-right: -50px;
 }
 
 .clerk-img img {
-    width: 500px;
+    width: 600px;
     height: 100%;
     object-fit: cover;
 }
